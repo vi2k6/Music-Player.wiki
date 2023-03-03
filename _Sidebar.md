@@ -1,1 +1,1 @@
-Support: <a href"https://t.me/devschats">@Devschats</a>
+Support: [@DevsChats](https://t.me/devschats)
