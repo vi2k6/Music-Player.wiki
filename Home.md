@@ -18,4 +18,4 @@ VcPlayer Is An Opensource Music Bot Project For Telegram.
 - **Thanks Message When Add The Bot Join On A Group**
 
 
-<i>If you face any problems with this repo report it on issues or contact us on</i> <a href"https://t.me/devschats">telegram</a>
+<i>If you face any problems with this repo report it on issues or contact us on [Telegram](https://t.me/devschats)
